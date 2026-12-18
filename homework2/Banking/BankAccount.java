@@ -1,3 +1,5 @@
+package Banking;
+
 public class BankAccount {
     public final String accountNumber;
     public BankAccount(String num){
