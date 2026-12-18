@@ -1,4 +1,4 @@
-import Banking.BankAccount;
+import banking.BankAccount;
 
 public class Main {
     public static void main(String[] args){
