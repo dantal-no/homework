@@ -1,4 +1,4 @@
-package Family;
+package family;
 
 //метод, объявленный как final не может быть переназначен в классе-наследнике
 public class Child extends Parent {
